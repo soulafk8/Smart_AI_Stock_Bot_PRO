@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+ta
+openpyxl
+requests
+python-telegram-bot
+schedule
